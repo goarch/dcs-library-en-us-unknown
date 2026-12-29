@@ -31,15 +31,15 @@ meMA.C1.acrostic.text = ""
 meMA.C1.title = titles_en_US_unknown.ti.CanonMartyrs
 meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintsM.text
 
-meMA.Ode1C1H.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode1C1H.ode = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.ode
+meMA.Ode1C1H.mode = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.mode
 meMA.Ode1C1H.greekmelody = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.greekname
 meMA.Ode1C1H.melody = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.melody
 meMA.Ode1C1H.incipit = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.incipit
 meMA.Ode1C1H.text = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.text
 
-meMA.Ode1C11.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode1C11.ode = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.ode
+meMA.Ode1C11.mode = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.mode
 meMA.Ode1C11.greekmelody = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.greekname
 meMA.Ode1C11.melody = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.notmetered
 meMA.Ode1C11.incipit = "Manifesting at the top of…"
@@ -69,15 +69,15 @@ meMA.Ode1C1T.melody = he.h.m6_en_US_unknown.heHE.OsEnIpeiroPezefsas.notmetered
 meMA.Ode1C1T.incipit = "O exalted holy Virgin, who…"
 meMA.Ode1C1T.text = "O exalted holy Virgin, who is the ornamentation from above of the athletes, who gave birth to Christ, Who is attractive in loveliness, entreat Him to make my soul beautiful."
 
-meMA.Ode3C1H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode3C1H.ode = he.h.m6_en_US_unknown.heHE.OukEstinAgios.ode
+meMA.Ode3C1H.mode = he.h.m6_en_US_unknown.heHE.OukEstinAgios.mode
 meMA.Ode3C1H.greekmelody = he.h.m6_en_US_unknown.heHE.OukEstinAgios.greekname
 meMA.Ode3C1H.melody = he.h.m6_en_US_unknown.heHE.OukEstinAgios.melody
 meMA.Ode3C1H.incipit = he.h.m6_en_US_unknown.heHE.OukEstinAgios.incipit
 meMA.Ode3C1H.text = he.h.m6_en_US_unknown.heHE.OukEstinAgios.text
 
-meMA.Ode3C11.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode3C11.ode = he.h.m6_en_US_unknown.heHE.OukEstinAgios.ode
+meMA.Ode3C11.mode = he.h.m6_en_US_unknown.heHE.OukEstinAgios.mode
 meMA.Ode3C11.greekmelody = he.h.m6_en_US_unknown.heHE.OukEstinAgios.greekname
 meMA.Ode3C11.melody = he.h.m6_en_US_unknown.heHE.OukEstinAgios.notmetered
 meMA.Ode3C11.incipit = "Standing in the middle of…"
@@ -101,13 +101,13 @@ meMA.Ode3C1T.melody = he.h.m6_en_US_unknown.heHE.OukEstinAgios.notmetered
 meMA.Ode3C1T.incipit = "As the cohort of the…"
 meMA.Ode3C1T.text = "As the cohort of the Forty-two Saints battled, they openly declared you to be the true Mother of God who is above all, who made them mighty by your intercessions."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.notmetered
 meMA.Ode3Kathisma1.incipit = "Bravely and with strength in…"
 meMA.Ode3Kathisma1.text = "Bravely and with strength in the face of the unrighteousness, and equipped in mind and word against the wicked, you clothed yourselves with the entire armor of our Christ and God. Resolutely grasping faith in hand as a sword for the battle, you placed hope as a shield on your shoulders in war; and as a chest piece, you were clothed with love; because of this, you truly routed the foes in defeat."
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3Kathisma2.mode = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma2.melody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma2.incipit = "Taken away in captivity and…"
@@ -123,15 +123,15 @@ meMA.Ode3KathismaSt.melody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.notmet
 meMA.Ode3KathismaSt.incipit = "As the ewe-lamb saw, suspended…"
 meMA.Ode3KathismaSt.text = "As the ewe-lamb saw, suspended on the Cross, the Redeemer and Shepherd and Lamb of God, in lamentation, she cried and mourned and she exclaimed sorrowfully: While the world rejoices on receiving salvation, yet my innards are enflamed as I behold You crucified; which You undertake in Your innards of mercy, O kind and patient Lord, spring without fail and Abyss of all mercy and love. Have compassion, then, and generously grant to Your servants remission of their sins; for they faithfully sing the praises of Your holy passion."
 
-meMA.Ode4C1H.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode4C1H.ode = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.ode
+meMA.Ode4C1H.mode = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.mode
 meMA.Ode4C1H.greekmelody = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.greekname
 meMA.Ode4C1H.melody = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.melody
 meMA.Ode4C1H.incipit = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.incipit
 meMA.Ode4C1H.text = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode4C11.ode = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.ode
+meMA.Ode4C11.mode = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.mode
 meMA.Ode4C11.greekmelody = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.greekname
 meMA.Ode4C11.melody = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.notmetered
 meMA.Ode4C11.incipit = "By the might of the…"
@@ -161,15 +161,15 @@ meMA.Ode4C1T.melody = he.h.m6_en_US_unknown.heHE.ChristosMouDynamis.notmetered
 meMA.Ode4C1T.incipit = "Understanding that you are a…"
 meMA.Ode4C1T.text = "Understanding that you are a pure Mother, O Maiden, the godly Martyrs, exulting in your glory, inherited the undying gifts in the highest."
 
-meMA.Ode5C1H.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode5C1H.ode = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.ode
+meMA.Ode5C1H.mode = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.mode
 meMA.Ode5C1H.greekmelody = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.greekname
 meMA.Ode5C1H.melody = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.melody
 meMA.Ode5C1H.incipit = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.incipit
 meMA.Ode5C1H.text = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.text
 
-meMA.Ode5C11.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode5C11.ode = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.ode
+meMA.Ode5C11.mode = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.mode
 meMA.Ode5C11.greekmelody = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.greekname
 meMA.Ode5C11.melody = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.notmetered
 meMA.Ode5C11.incipit = "You manifested as mystical lanterns…"
@@ -193,15 +193,15 @@ meMA.Ode5C1T.melody = he.h.m6_en_US_unknown.heHE.ToTheioFengeiSou.notmetered
 meMA.Ode5C1T.incipit = "O pure Virgin, I ask…"
 meMA.Ode5C1T.text = "O pure Virgin, I ask you, guide my mind’s movement to God, who, being the Way of Life, has made the path smooth for the champions so that they may be led to the Heavens."
 
-meMA.Ode6C1H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode6C1H.ode = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.ode
+meMA.Ode6C1H.mode = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.mode
 meMA.Ode6C1H.greekmelody = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.greekname
 meMA.Ode6C1H.melody = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.melody
 meMA.Ode6C1H.incipit = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.incipit
 meMA.Ode6C1H.text = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode6C11.ode = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.ode
+meMA.Ode6C11.mode = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.mode
 meMA.Ode6C11.greekmelody = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.greekname
 meMA.Ode6C11.melody = he.h.m6_en_US_unknown.heHE.TouViouTinThalassan.notmetered
 meMA.Ode6C11.incipit = "Guided by the sail of…"
@@ -227,15 +227,15 @@ meMA.Ode6C1T.text = "The Mother of God and Maiden supernaturally conceived You a
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C1H.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode7C1H.ode = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.ode
+meMA.Ode7C1H.mode = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.mode
 meMA.Ode7C1H.greekmelody = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.greekname
 meMA.Ode7C1H.melody = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.melody
 meMA.Ode7C1H.incipit = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.incipit
 meMA.Ode7C1H.text = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode7C11.ode = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.ode
+meMA.Ode7C11.mode = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.mode
 meMA.Ode7C11.greekmelody = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.greekname
 meMA.Ode7C11.melody = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.notmetered
 meMA.Ode7C11.incipit = "After being incarcerated for many…"
@@ -259,15 +259,15 @@ meMA.Ode7C1T.melody = he.h.m6_en_US_unknown.heHE.DrosovolonMenTinKaminon.notmete
 meMA.Ode7C1T.incipit = "You, O pure one, are…"
 meMA.Ode7C1T.text = "You, O pure one, are the tome of a new book having inscribed in you the Word, Who has etched into the Book of Life the divine athletes who conscientiously completed what He has written."
 
-meMA.Ode8C1H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode8C1H.ode = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.ode
+meMA.Ode8C1H.mode = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.mode
 meMA.Ode8C1H.greekmelody = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.greekname
 meMA.Ode8C1H.melody = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.melody
 meMA.Ode8C1H.incipit = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.incipit
 meMA.Ode8C1H.text = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.text
 
-meMA.Ode8C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode8C11.ode = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.ode
+meMA.Ode8C11.mode = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.mode
 meMA.Ode8C11.greekmelody = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.greekname
 meMA.Ode8C11.melody = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.notmetered
 meMA.Ode8C11.incipit = "Beginning the holy race track…"
@@ -291,15 +291,15 @@ meMA.Ode8C1T.melody = he.h.m6_en_US_unknown.heHE.EkFlogosToisOsiois.notmetered
 meMA.Ode8C1T.incipit = "The holy Archangel appeared to…"
 meMA.Ode8C1T.text = "The holy Archangel appeared to you as a bridegroom, saying to you: Rejoice, O throne of God in fire, pure and unblemished Virgin, anchor of the champions who confessed God incarnate."
 
-meMA.Ode9C1H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode9C1H.ode = he.h.m6_en_US_unknown.heHE.TheonAnthropois.ode
+meMA.Ode9C1H.mode = he.h.m6_en_US_unknown.heHE.TheonAnthropois.mode
 meMA.Ode9C1H.greekmelody = he.h.m6_en_US_unknown.heHE.TheonAnthropois.greekname
 meMA.Ode9C1H.melody = he.h.m6_en_US_unknown.heHE.TheonAnthropois.melody
 meMA.Ode9C1H.incipit = he.h.m6_en_US_unknown.heHE.TheonAnthropois.incipit
 meMA.Ode9C1H.text = he.h.m6_en_US_unknown.heHE.TheonAnthropois.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_unknown.misc.Mode6
+meMA.Ode9C11.ode = he.h.m6_en_US_unknown.heHE.TheonAnthropois.ode
+meMA.Ode9C11.mode = he.h.m6_en_US_unknown.heHE.TheonAnthropois.mode
 meMA.Ode9C11.greekmelody = he.h.m6_en_US_unknown.heHE.TheonAnthropois.greekname
 meMA.Ode9C11.melody = he.h.m6_en_US_unknown.heHE.TheonAnthropois.notmetered
 meMA.Ode9C11.incipit = "You are declared worthy to…"

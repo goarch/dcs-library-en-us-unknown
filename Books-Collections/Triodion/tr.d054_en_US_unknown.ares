@@ -24,13 +24,13 @@ trVE.AposMartyric.melody = ""
 trVE.AposMartyric.text = "" //oc.m8.d5_en_US_unknown.ocVE.Aposticha3.text
 
 trVE.Stichera01.poet = ""
-trVE.Stichera01.mode = miscellanea_en_US_unknown.misc.Mode8
+trVE.Stichera01.mode = he.a.m8_en_US_unknown.heAU.KyrieEiKaiKritirio.mode
 trVE.Stichera01.greekmelody = he.a.m8_en_US_unknown.heAU.KyrieEiKaiKritirio.greekname
 trVE.Stichera01.melody = he.a.m8_en_US_unknown.heAU.KyrieEiKaiKritirio.notmetered
 trVE.Stichera01.incipit = "…"
 trVE.Stichera01.text = ""
 
-trVE.Stichera02.mode = miscellanea_en_US_unknown.misc.Mode8
+trVE.Stichera02.mode = he.a.m8_en_US_unknown.heAU.KyrieEiKaiKritirio.mode
 trVE.Stichera02.greekmelody = he.a.m8_en_US_unknown.heAU.KyrieEiKaiKritirio.greekname
 trVE.Stichera02.melody = he.a.m8_en_US_unknown.heAU.KyrieEiKaiKritirio.notmetered
 trVE.Stichera02.incipit = "…"
@@ -850,20 +850,20 @@ trMA.Ode3C2T.text = "O Mother of God, without knowing man you gave birth within 
 // Kathismata
 
 trMA.Ode3Kathisma1.poet = poets_en_US_unknown.po.Iosif
-trMA.Ode3Kathisma1.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode3Kathisma1.mode = he.a.m8_en_US_unknown.heAU.AnestisEkNekron.mode
 trMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_unknown.heAU.AnestisEkNekron.greekname
 trMA.Ode3Kathisma1.melody = he.a.m8_en_US_unknown.heAU.AnestisEkNekron.notmetered
 trMA.Ode3Kathisma1.incipit = "…"
 trMA.Ode3Kathisma1.text = ""
 
 trMA.Ode3Kathisma2.poet = poets_en_US_unknown.po.Theodorou
-trMA.Ode3Kathisma2.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode3Kathisma2.mode = he.a.m8_en_US_unknown.heAU.ToProstachthen.mode
 trMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_unknown.heAU.ToProstachthen.greekname
 trMA.Ode3Kathisma2.melody = he.a.m8_en_US_unknown.heAU.ToProstachthen.notmetered
 trMA.Ode3Kathisma2.incipit = "…"
 trMA.Ode3Kathisma2.text = ""
 
-trMA.Ode3Kathisma3.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode3Kathisma3.mode = he.a.m8_en_US_unknown.heAU.ToProstachthen.mode
 trMA.Ode3Kathisma3.greekmelody = he.a.m8_en_US_unknown.heAU.ToProstachthen.greekname
 trMA.Ode3Kathisma3.melody = he.a.m8_en_US_unknown.heAU.ToProstachthen.notmetered
 trMA.Ode3Kathisma3.incipit = "…"
@@ -877,15 +877,15 @@ trMA.C3.title = "Three-ode Canon."
 trMA.C4.poet = poets_en_US_unknown.po.Theodorou
 trMA.C4.title = "Another three-ode Canon."
 
-trMA.Ode4C3H.ode = miscellanea_en_US_unknown.misc.Ode4
-trMA.Ode4C3H.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode4C3H.ode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.ode
+trMA.Ode4C3H.mode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.mode
 trMA.Ode4C3H.greekmelody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.greekname
 trMA.Ode4C3H.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.melody
 trMA.Ode4C3H.incipit = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.incipit
 trMA.Ode4C3H.text = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.text
 
-trMA.Ode4C31.ode = miscellanea_en_US_unknown.misc.Ode4
-trMA.Ode4C31.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode4C31.ode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.ode
+trMA.Ode4C31.mode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.mode
 trMA.Ode4C31.greekmelody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.greekname
 trMA.Ode4C31.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.notmetered
 trMA.Ode4C31.incipit = "…"
@@ -909,15 +909,15 @@ trMA.Ode4C3T.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.notmetered
 trMA.Ode4C3T.incipit = "…"
 trMA.Ode4C3T.text = ""
 
-trMA.Ode4C4H.ode = miscellanea_en_US_unknown.misc.Ode4
-trMA.Ode4C4H.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode4C4H.ode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.ode
+trMA.Ode4C4H.mode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.mode
 trMA.Ode4C4H.greekmelody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.greekname
 trMA.Ode4C4H.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.melody
 trMA.Ode4C4H.incipit = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.incipit
 trMA.Ode4C4H.text = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.text
 
-trMA.Ode4C41.ode = miscellanea_en_US_unknown.misc.Ode4
-trMA.Ode4C41.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode4C41.ode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.ode
+trMA.Ode4C41.mode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.mode
 trMA.Ode4C41.greekmelody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.greekname
 trMA.Ode4C41.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrieTinAkoinSou.notmetered
 trMA.Ode4C41.incipit = "…"
@@ -1859,15 +1859,15 @@ trMA.Ode8C2H.text = "Him Whom the heavenly hosts glorify and before Whom Cherubi
 
 // Ode 9 Triodion
 
-trMA.Ode9C3H.ode = miscellanea_en_US_unknown.misc.Ode9
-trMA.Ode9C3H.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode9C3H.ode = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.ode
+trMA.Ode9C3H.mode = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.mode
 trMA.Ode9C3H.greekmelody = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.greekname
 trMA.Ode9C3H.melody = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.melody
 trMA.Ode9C3H.incipit = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.incipit
 trMA.Ode9C3H.text = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.text
 
-trMA.Ode9C31.ode = miscellanea_en_US_unknown.misc.Ode9
-trMA.Ode9C31.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode9C31.ode = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.ode
+trMA.Ode9C31.mode = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.mode
 trMA.Ode9C31.greekmelody = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.greekname
 trMA.Ode9C31.melody = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.notmetered
 trMA.Ode9C31.incipit = "…"
@@ -1891,15 +1891,15 @@ trMA.Ode9C3T.melody = he.h.m8_en_US_unknown.heHE.KyriosTheotokon.notmetered
 trMA.Ode9C3T.incipit = "…"
 trMA.Ode9C3T.text = ""
 
-trMA.Ode9C4H.ode = miscellanea_en_US_unknown.misc.Ode9
-trMA.Ode9C4H.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode9C4H.ode = he.h.m8_en_US_unknown.heHE.SeTinOuranou.ode
+trMA.Ode9C4H.mode = he.h.m8_en_US_unknown.heHE.SeTinOuranou.mode
 trMA.Ode9C4H.greekmelody = he.h.m8_en_US_unknown.heHE.SeTinOuranou.greekname
 trMA.Ode9C4H.melody = he.h.m8_en_US_unknown.heHE.SeTinOuranou.melody
 trMA.Ode9C4H.incipit = he.h.m8_en_US_unknown.heHE.SeTinOuranou.incipit
 trMA.Ode9C4H.text = he.h.m8_en_US_unknown.heHE.SeTinOuranou.text
 
-trMA.Ode9C41.ode = miscellanea_en_US_unknown.misc.Ode9
-trMA.Ode9C41.mode = miscellanea_en_US_unknown.misc.Mode8
+trMA.Ode9C41.ode = he.h.m8_en_US_unknown.heHE.SeTinOuranou.ode
+trMA.Ode9C41.mode = he.h.m8_en_US_unknown.heHE.SeTinOuranou.mode
 trMA.Ode9C41.greekmelody = he.h.m8_en_US_unknown.heHE.SeTinOuranou.greekname
 trMA.Ode9C41.melody = he.h.m8_en_US_unknown.heHE.SeTinOuranou.notmetered
 trMA.Ode9C41.incipit = "…"

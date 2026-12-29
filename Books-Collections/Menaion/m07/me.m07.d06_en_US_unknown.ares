@@ -1,7 +1,7 @@
 A_Resource_Whose_Name = me.m07.d06_en_US_unknown
 
-meMA.Ode1C11.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_unknown.heHE.AsomenToKyrio.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_unknown.heHE.AsomenToKyrio.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_unknown.heHE.AsomenToKyrio.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_unknown.heHE.AsomenToKyrio.notmetered
 meMA.Ode1C11.incipit = "Father, you now stand…"
@@ -25,8 +25,8 @@ meMA.Ode1C1T.melody = he.h.m8_en_US_unknown.heHE.AsomenToKyrio.notmetered
 meMA.Ode1C1T.incipit = "…"
 meMA.Ode1C1T.text = "All-blameless Virgin, save me, who am tossed in a storm of all the pleasures. You gave birth to the Savior, the serenity of all."
 
-meMA.Ode3C11.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.notmetered
 meMA.Ode3C11.incipit = "…"
@@ -50,7 +50,7 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.notmetered
 meMA.Ode3C1T.incipit = "…"
 meMA.Ode3C1T.text = "We extol you, O pure one, the place of holiness and allegorical table that received the Bread, Christ, the Life of all."
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode3Kathisma1.mode = he.a.m1_en_US_unknown.heAU.TonTafonSouSotir.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m1_en_US_unknown.heAU.TonTafonSouSotir.greekname
 meMA.Ode3Kathisma1.melody = he.a.m1_en_US_unknown.heAU.TonTafonSouSotir.notmetered
 meMA.Ode3Kathisma1.incipit = "…"
@@ -61,8 +61,8 @@ meMA.Ode3KathismaT.melody = he.a.m1_en_US_unknown.heAU.TonTafonSouSotir.notmeter
 meMA.Ode3KathismaT.incipit = "…"
 meMA.Ode3KathismaT.text = "Through his mother's voice, John, that great preacher of grace, called you the nurse and Mother of God, O pure Virgin, when by the Spirit he recognized the Lord God in your womb. And after he was born, with his finger he pointed out Christ the Lamb, who by assuming inferior human nature takes away the sins of the world."
 
-meMA.Ode4C11.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode4C11.ode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C11.incipit = "…"
@@ -86,8 +86,8 @@ meMA.Ode4C1T.melody = he.h.m8_en_US_unknown.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C1T.incipit = "…"
 meMA.Ode4C1T.text = "All-blameless Virgin, long ago Habakkuk foresaw you as an uncut mountain, from which God appeared and renewed us who were damaged."
 
-meMA.Ode5C11.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_unknown.heHE.OrthrizontesVoomenSoi.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_unknown.heHE.OrthrizontesVoomenSoi.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_unknown.heHE.OrthrizontesVoomenSoi.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_unknown.heHE.OrthrizontesVoomenSoi.notmetered
 meMA.Ode5C11.incipit = "…"
@@ -105,8 +105,8 @@ meMA.Ode5C1T.melody = he.h.m8_en_US_unknown.heHE.OrthrizontesVoomenSoi.notmetere
 meMA.Ode5C1T.incipit = "…"
 meMA.Ode5C1T.text = "Virgin Theotokos, since you gave birth to the unwaning Sun of grace, enlighten me who am darkened."
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C11.incipit = "…"
@@ -130,8 +130,8 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C1T.incipit = "…"
 meMA.Ode6C1T.text = "O all-blameless Mary, the pure treasure of virginity, purify my mind of the darkness caused by the passions, and fill my heart with grace and righteousness."
 
-meMA.Ode7C11.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_unknown.heHE.PaidesEvraion.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_unknown.heHE.PaidesEvraion.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_unknown.heHE.PaidesEvraion.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_unknown.heHE.PaidesEvraion.notmetered
 meMA.Ode7C11.incipit = "…"
@@ -149,8 +149,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_unknown.heHE.PaidesEvraion.notmetered
 meMA.Ode7C1T.incipit = "…"
 meMA.Ode7C1T.text = "Mother of the Savior, save me, for I am stuck in the ocean of my sins. Snatch me from all the mischief of the enemy, so that I, being saved, might magnify your protection."
 
-meMA.Ode8C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C11.incipit = "…"
@@ -174,8 +174,8 @@ meMA.Ode8C1T.melody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C1T.incipit = "…"
 meMA.Ode8C1T.text = "Pure Virgin, sanctified by the Spirit, you received in your womb the Maker of man's nature, and you gave birth to Him ineffably. We continually extol Him and sing: Bless Him, O you children; O you priests, sing His praises; exalt Him, O you people, unto the ages."
 
-meMA.Ode9C11.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.notmetered
 meMA.Ode9C11.incipit = "…"

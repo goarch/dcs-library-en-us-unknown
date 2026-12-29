@@ -43,8 +43,8 @@ meMA.C2.acrostic.text = ""
 meMA.C2.title = titles_en_US_unknown.ti.CanonHieromartyr
 meMA.C2.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 
-meMA.Ode1C21.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode1C21.ode = he.h.m4_en_US_unknown.heHE.ThalassisToErythraion.ode
+meMA.Ode1C21.mode = he.h.m4_en_US_unknown.heHE.ThalassisToErythraion.mode
 meMA.Ode1C21.greekmelody = he.h.m4_en_US_unknown.heHE.ThalassisToErythraion.greekname
 meMA.Ode1C21.melody = he.h.m4_en_US_unknown.heHE.ThalassisToErythraion.notmetered
 meMA.Ode1C21.incipit = "O glorious shepherd and Martyr…"
@@ -68,8 +68,8 @@ meMA.Ode1C2T.melody = he.h.m4_en_US_unknown.heHE.ThalassisToErythraion.notmetere
 meMA.Ode1C2T.incipit = "O immaculate one, the penalty…"
 meMA.Ode1C2T.text = "O immaculate one, the penalty of our forefathers has been undone. You have given birth to God, Who was before the ages yet became a small infant. He has truly given a new nature to mankind."
 
-meMA.Ode3C21.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3C21.ode = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3C21.mode = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3C21.greekmelody = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3C21.melody = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C21.incipit = "O righteous Phocas, you saved…"
@@ -93,8 +93,8 @@ meMA.Ode3C2T.melody = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.notmetered
 meMA.Ode3C2T.incipit = "O only all-blessed Lady, God…"
 meMA.Ode3C2T.text = "O only all-blessed Lady, God was united to mortals in His compassion and put an end to the curse when He took on flesh from you."
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3H.ode = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.ode
+meMA.Ode3H.mode = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.mode
 meMA.Ode3H.greekmelody = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.greekname
 meMA.Ode3H.melody = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.melody
 meMA.Ode3H.incipit = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.incipit
@@ -102,7 +102,7 @@ meMA.Ode3H.text = he.h.m4_en_US_unknown.heHE.EffrainetaiEpiSoi.text
 
 meMA.Oikos1.text = ""
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3Kathisma2.mode = he.a.m4_en_US_unknown.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m4_en_US_unknown.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma2.melody = he.a.m4_en_US_unknown.heAU.TachyProkatalave.notmetered
 meMA.Ode3Kathisma2.incipit = "O Phocas, the grace of…"
@@ -113,8 +113,8 @@ meMA.Ode3KathismaT.melody = he.a.m4_en_US_unknown.heAU.TachyProkatalave.notmeter
 meMA.Ode3KathismaT.incipit = "O all-blameless Virgin, you have…"
 meMA.Ode3KathismaT.text = "O all-blameless Virgin, you have given birth to God, Who is transcendent in Essence. With the Angels, O only all-lauded one, implore Him without ceasing that He may grant the pardon of our transgressions and the correction of our life before the end of us who duly and faithfully praise you with longing."
 
-meMA.Ode4C21.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode4C21.ode = he.h.m4_en_US_unknown.heHE.EparthentaSeIdousa.ode
+meMA.Ode4C21.mode = he.h.m4_en_US_unknown.heHE.EparthentaSeIdousa.mode
 meMA.Ode4C21.greekmelody = he.h.m4_en_US_unknown.heHE.EparthentaSeIdousa.greekname
 meMA.Ode4C21.melody = he.h.m4_en_US_unknown.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C21.incipit = "O most sacred Phocas, the…"
@@ -138,8 +138,8 @@ meMA.Ode4C2T.melody = he.h.m4_en_US_unknown.heHE.EparthentaSeIdousa.notmetered
 meMA.Ode4C2T.incipit = "O Virgin, you were shown…"
 meMA.Ode4C2T.text = "O Virgin, you were shown to still be a virgin after giving birth. You conceived without experience of wedlock. O Lady, we cry to you with voices that will never be silent and with faith that will never doubt: “Rejoice”"
 
-meMA.Ode5C21.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode5C21.ode = he.h.m4_en_US_unknown.heHE.SyKyrieMouFos.ode
+meMA.Ode5C21.mode = he.h.m4_en_US_unknown.heHE.SyKyrieMouFos.mode
 meMA.Ode5C21.greekmelody = he.h.m4_en_US_unknown.heHE.SyKyrieMouFos.greekname
 meMA.Ode5C21.melody = he.h.m4_en_US_unknown.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C21.incipit = "O most sacred Phocas, you…"
@@ -163,8 +163,8 @@ meMA.Ode5C2T.melody = he.h.m4_en_US_unknown.heHE.SyKyrieMouFos.notmetered
 meMA.Ode5C2T.incipit = "O Lady Theotokos, the Wisdom…"
 meMA.Ode5C2T.text = "O Lady Theotokos, the Wisdom of God thought it good to build a House for Himself with your pure blood."
 
-meMA.Ode6C21.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode6C21.ode = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6C21.mode = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6C21.greekmelody = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6C21.melody = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C21.incipit = "O all-wise Phocas, you dried…"
@@ -188,8 +188,8 @@ meMA.Ode6C2T.melody = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.notmetered
 meMA.Ode6C2T.incipit = "O all-holy Maiden, the Logos…"
 meMA.Ode6C2T.text = "O all-holy Maiden, the Logos brought salvation when He emptied Himself like a shower of rain in your inviolate womb. He has dried up the floods of evil by divine power."
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode6H.ode = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.ode
+meMA.Ode6H.mode = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.mode
 meMA.Ode6H.greekmelody = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.greekname
 meMA.Ode6H.melody = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.melody
 meMA.Ode6H.incipit = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.incipit
@@ -197,8 +197,8 @@ meMA.Ode6H.text = he.h.m4_en_US_unknown.heHE.ThysoSoiMetaFonis.text
 
 meMA.Oikos2.text = ""
 
-meMA.Ode7C21.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode7C21.ode = he.h.m4_en_US_unknown.heHE.EnTiKaminoAvramiaioi.ode
+meMA.Ode7C21.mode = he.h.m4_en_US_unknown.heHE.EnTiKaminoAvramiaioi.mode
 meMA.Ode7C21.greekmelody = he.h.m4_en_US_unknown.heHE.EnTiKaminoAvramiaioi.greekname
 meMA.Ode7C21.melody = he.h.m4_en_US_unknown.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C21.incipit = "O all-wise Phocas, you did…"
@@ -222,8 +222,8 @@ meMA.Ode7C2T.melody = he.h.m4_en_US_unknown.heHE.EnTiKaminoAvramiaioi.notmetered
 meMA.Ode7C2T.incipit = "O all-blameless Maiden, since you…"
 meMA.Ode7C2T.text = "O all-blameless Maiden, since you are good, renew the decrepit house of my soul through repentance, for you have renewed all of humanity through your birth-giving."
 
-meMA.Ode8C21.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C21.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode8C21.ode = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8C21.mode = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8C21.greekmelody = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8C21.melody = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.notmetered
 meMA.Ode8C21.incipit = "O wise Phocas, grace was…"
@@ -253,15 +253,15 @@ meMA.Ode8C2T.melody = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.notmeter
 meMA.Ode8C2T.incipit = "O all-pure Lady, the ark…"
 meMA.Ode8C2T.text = "O all-pure Lady, the ark of the Law, and the vessel that held the manna, the sacred table, and the lampstand gleaming with gold were all a prefiguration of you, who conceived the Light for the revelation of the nations which illuminates the farthest reaches of the earth with holy knowledge."
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode8H.ode = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.ode
+meMA.Ode8H.mode = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.mode
 meMA.Ode8H.greekmelody = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.greekname
 meMA.Ode8H.melody = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.melody
 meMA.Ode8H.incipit = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.incipit
 meMA.Ode8H.text = he.h.m4_en_US_unknown.heHE.CheirasEkpetasasDaniil.text
 
-meMA.Ode9C21.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode9C21.ode = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.ode
+meMA.Ode9C21.mode = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.mode
 meMA.Ode9C21.greekmelody = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.greekname
 meMA.Ode9C21.melody = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.notmetered
 meMA.Ode9C21.incipit = "With sacred songs inspired by…"
@@ -291,8 +291,8 @@ meMA.Ode9C2T.melody = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.notmetered
 meMA.Ode9C2T.incipit = "O pure Virgin, enlighten my…"
 meMA.Ode9C2T.text = "O pure Virgin, enlighten my soul, which has become dark through sin. Save me from the eternal flame and darkness by your mediation, so that I may joyfully praise your majesty."
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode9H.ode = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.ode
+meMA.Ode9H.mode = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.mode
 meMA.Ode9H.greekmelody = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.greekname
 meMA.Ode9H.melody = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.melody
 meMA.Ode9H.incipit = he.h.m4_en_US_unknown.heHE.LithosAcheirotmitos.incipit

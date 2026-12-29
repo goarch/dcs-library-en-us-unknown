@@ -32,29 +32,29 @@ meMA.C1.poet = poets_en_US_unknown.po.IoannouMonachou
 meMA.C1.title = titles_en_US_unknown.ti.CanonSaintM
 meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.text
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.ode
+meMA.Ode6H.mode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.incipit
 meMA.Ode6H.text = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.text
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_unknown.heHE.MousikonOrganon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_unknown.heHE.MousikonOrganon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_unknown.heHE.MousikonOrganon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_unknown.heHE.MousikonOrganon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_unknown.heHE.MousikonOrganon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_unknown.heHE.MousikonOrganon.text
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_unknown.heHE.TinAgninEndoxos.ode
+meMA.Ode9H.mode = he.h.m8_en_US_unknown.heHE.TinAgninEndoxos.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_unknown.heHE.TinAgninEndoxos.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_unknown.heHE.TinAgninEndoxos.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_unknown.heHE.TinAgninEndoxos.incipit

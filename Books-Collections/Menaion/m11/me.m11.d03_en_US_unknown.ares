@@ -38,8 +38,8 @@ meMA.C2.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 
 //canons translated by Austin Martin, 2019
 
-meMA.Ode1C11.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode1C11.ode = he.h.m1_en_US_unknown.heHE.SouITropaiouchos.ode
+meMA.Ode1C11.mode = he.h.m1_en_US_unknown.heHE.SouITropaiouchos.mode
 meMA.Ode1C11.greekmelody = he.h.m1_en_US_unknown.heHE.SouITropaiouchos.greekname
 meMA.Ode1C11.melody = he.h.m1_en_US_unknown.heHE.SouITropaiouchos.notmetered
 meMA.Ode1C11.incipit = "O Martyrs, you are brightly…"
@@ -63,8 +63,8 @@ meMA.Ode1C1T.melody = he.h.m1_en_US_unknown.heHE.SouITropaiouchos.notmetered
 meMA.Ode1C1T.incipit = "O Virgin, ask the incomprehensible…"
 meMA.Ode1C1T.text = "O Virgin, ask the incomprehensible God to deliver your servants from troubles, for you gave birth to Him when He was circumscribed in a body and made flesh because of His great goodness."
 
-meMA.Ode1C21.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode1C21.ode = he.h.m4_en_US_unknown.heHE.ToOdigisantiPalai.ode
+meMA.Ode1C21.mode = he.h.m4_en_US_unknown.heHE.ToOdigisantiPalai.mode
 meMA.Ode1C21.greekmelody = he.h.m4_en_US_unknown.heHE.ToOdigisantiPalai.greekname
 meMA.Ode1C21.melody = he.h.m4_en_US_unknown.heHE.ToOdigisantiPalai.notmetered
 meMA.Ode1C21.incipit = "O Saint, change the distemper…"
@@ -88,8 +88,8 @@ meMA.Ode1C2T.melody = he.h.m4_en_US_unknown.heHE.ToOdigisantiPalai.notmetered
 meMA.Ode1C2T.incipit = "O gracious Lady, you brought…"
 meMA.Ode1C2T.text = "O gracious Lady, you brought forth Life and thus restored our fall from life by giving birth to the Savior of all. By your intercessions He grants all of us the remission of sins."
 
-meMA.Ode3C11.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode3C11.ode = he.h.m1_en_US_unknown.heHE.OMonosEidos.ode
+meMA.Ode3C11.mode = he.h.m1_en_US_unknown.heHE.OMonosEidos.mode
 meMA.Ode3C11.greekmelody = he.h.m1_en_US_unknown.heHE.OMonosEidos.greekname
 meMA.Ode3C11.melody = he.h.m1_en_US_unknown.heHE.OMonosEidos.notmetered
 meMA.Ode3C11.incipit = "O sacred Akepsimas, after incinerating…"
@@ -113,8 +113,8 @@ meMA.Ode3C1T.melody = he.h.m1_en_US_unknown.heHE.OMonosEidos.notmetered
 meMA.Ode3C1T.incipit = "O all-blameless Lady who is…"
 meMA.Ode3C1T.text = "O all-blameless Lady who is the all-holy Virgin Bride of God, the Sun that never sets dawned on us from you. By the rays of His light, He illuminates the world which is held in darkness and is perishing by the deceit of the destroyer."
 
-meMA.Ode3C21.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3C21.ode = he.h.m4_en_US_unknown.heHE.OStereonVrontin.ode
+meMA.Ode3C21.mode = he.h.m4_en_US_unknown.heHE.OStereonVrontin.mode
 meMA.Ode3C21.greekmelody = he.h.m4_en_US_unknown.heHE.OStereonVrontin.greekname
 meMA.Ode3C21.melody = he.h.m4_en_US_unknown.heHE.OStereonVrontin.notmetered
 meMA.Ode3C21.incipit = "O Saint, you could not…"
@@ -138,8 +138,8 @@ meMA.Ode3C2T.melody = he.h.m4_en_US_unknown.heHE.OStereonVrontin.notmetered
 meMA.Ode3C2T.incipit = "O Lady, the Prophet saw…"
 meMA.Ode3C2T.text = "O Lady, the Prophet saw you as a great mountain with a summit above all the hills of the ranks of the angels, and he thus exclaimed: “A virgin shall give birth in a manner free of blame.”"
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3H.ode = he.h.m4_en_US_unknown.heHE.OStereonVrontin.ode
+meMA.Ode3H.mode = he.h.m4_en_US_unknown.heHE.OStereonVrontin.mode
 meMA.Ode3H.greekmelody = he.h.m4_en_US_unknown.heHE.OStereonVrontin.greekname
 meMA.Ode3H.melody = he.h.m4_en_US_unknown.heHE.OStereonVrontin.melody
 meMA.Ode3H.incipit = he.h.m4_en_US_unknown.heHE.OStereonVrontin.incipit
@@ -147,20 +147,20 @@ meMA.Ode3H.text = he.h.m4_en_US_unknown.heHE.OStereonVrontin.text
 
 meMA.Oikos1.text = ""
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3Kathisma1.mode = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma1.melody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma1.incipit = "The courageous and noble champion…"
 meMA.Ode3Kathisma1.text = "The courageous and noble champion Joseph, Akepsimas the destroyer of delusion, and the invincible and glorious athlete Aethalas are bright and radiant stars of the holy Faith. Truly they are worthy to be praised in hymns on this day. They diminished the glory of the Persians by refusing to offer a sacrifice to the sun or worship the fire. Thus let us faithfully exclaim: “Intercede with Christ our God that He may grant remission of all the sins of those who venerate their sacred memorial.”"
 
-meMA.Ode3Kathisma2.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3Kathisma2.mode = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.mode
 meMA.Ode3Kathisma2.greekmelody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.greekname
 meMA.Ode3Kathisma2.melody = he.a.m8_en_US_unknown.heAU.TinSofianKaiLogon.notmetered
 meMA.Ode3Kathisma2.incipit = "O prizewinner and Great Martyr…"
 meMA.Ode3Kathisma2.text = "O prizewinner and Great Martyr George, you courageously overthrew the tyrants and all their might by the strength of the sign of Christ the Savior, the sign of Whom you were fully armed with as the champion of the Faith. You strengthened the faithful in their faith when you exposed the depravity of the idols, O godly-minded George. Thus, as is right, you have received from the hand of the Lord the crowns of your victory, for you have struggled in martyrdom. Intercede with Christ our God that He may grant remission of all the sins of those who venerate your sacred memorial."
 
-meMA.Ode4C11.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode4C11.ode = he.h.m1_en_US_unknown.heHE.OrosSeTiChariti.ode
+meMA.Ode4C11.mode = he.h.m1_en_US_unknown.heHE.OrosSeTiChariti.mode
 meMA.Ode4C11.greekmelody = he.h.m1_en_US_unknown.heHE.OrosSeTiChariti.greekname
 meMA.Ode4C11.melody = he.h.m1_en_US_unknown.heHE.OrosSeTiChariti.notmetered
 meMA.Ode4C11.incipit = "O wise Akepsimas, you mightily…"
@@ -184,8 +184,8 @@ meMA.Ode4C1T.melody = he.h.m1_en_US_unknown.heHE.OrosSeTiChariti.notmetered
 meMA.Ode4C1T.incipit = "O blessed George, when He…"
 meMA.Ode4C1T.text = "O blessed George, when He set your soul on fire Who came to cast the fire of the Logos upon the entire earth, you did not conceal Him at all but fervently exclaimed: “Christ is my steadfastness.”"
 
-meMA.Ode4C21.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode4C21.ode = he.h.m4_en_US_unknown.heHE.EisakikoaKyrie.ode
+meMA.Ode4C21.mode = he.h.m4_en_US_unknown.heHE.EisakikoaKyrie.mode
 meMA.Ode4C21.greekmelody = he.h.m4_en_US_unknown.heHE.EisakikoaKyrie.greekname
 meMA.Ode4C21.melody = he.h.m4_en_US_unknown.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C21.incipit = "O all-blessed George, because of…"
@@ -209,8 +209,8 @@ meMA.Ode4C2T.melody = he.h.m4_en_US_unknown.heHE.EisakikoaKyrie.notmetered
 meMA.Ode4C2T.incipit = "O all-pure Theotokos, only you…"
 meMA.Ode4C2T.text = "O all-pure Theotokos, only you held in your womb the One Who holds the whole world together. Only you gave birth to the One Who is apprehended beyond understanding."
 
-meMA.Ode5C11.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode5C11.ode = he.h.m1_en_US_unknown.heHE.OFotisasTiEllampsei.ode
+meMA.Ode5C11.mode = he.h.m1_en_US_unknown.heHE.OFotisasTiEllampsei.mode
 meMA.Ode5C11.greekmelody = he.h.m1_en_US_unknown.heHE.OFotisasTiEllampsei.greekname
 meMA.Ode5C11.melody = he.h.m1_en_US_unknown.heHE.OFotisasTiEllampsei.notmetered
 meMA.Ode5C11.incipit = "O celebrated Martyrs, you were…"
@@ -234,8 +234,8 @@ meMA.Ode5C1T.melody = he.h.m1_en_US_unknown.heHE.OFotisasTiEllampsei.notmetered
 meMA.Ode5C1T.incipit = "O all-blameless one, He that…"
 meMA.Ode5C1T.text = "O all-blameless one, He that lived in your womb without seed preserved you the unspotted virgin to be as you were before giving birth. He came forth from you as both God and man, so that he may deify that which He had received in His goodness."
 
-meMA.Ode5C21.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode5C21.ode = he.h.m4_en_US_unknown.heHE.AnateilonMoiKyrie.ode
+meMA.Ode5C21.mode = he.h.m4_en_US_unknown.heHE.AnateilonMoiKyrie.mode
 meMA.Ode5C21.greekmelody = he.h.m4_en_US_unknown.heHE.AnateilonMoiKyrie.greekname
 meMA.Ode5C21.melody = he.h.m4_en_US_unknown.heHE.AnateilonMoiKyrie.notmetered
 meMA.Ode5C21.incipit = "O Saint, you put the…"
@@ -259,8 +259,8 @@ meMA.Ode5C2T.melody = he.h.m4_en_US_unknown.heHE.AnateilonMoiKyrie.notmetered
 meMA.Ode5C2T.incipit = "O all-blameless Lady, cast down…"
 meMA.Ode5C2T.text = "O all-blameless Lady, cast down the arrogant heretics who unceasingly assault the Orthodox people, for you are the Mother of God and have the power to do as you will."
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode6C11.ode = he.h.m1_en_US_unknown.heHE.EkyklosenImas.ode
+meMA.Ode6C11.mode = he.h.m1_en_US_unknown.heHE.EkyklosenImas.mode
 meMA.Ode6C11.greekmelody = he.h.m1_en_US_unknown.heHE.EkyklosenImas.greekname
 meMA.Ode6C11.melody = he.h.m1_en_US_unknown.heHE.EkyklosenImas.notmetered
 meMA.Ode6C11.incipit = "O wise Martyrs, the waves…"
@@ -284,8 +284,8 @@ meMA.Ode6C1T.melody = he.h.m1_en_US_unknown.heHE.EkyklosenImas.notmetered
 meMA.Ode6C1T.incipit = "O immaculate Virgin, the enemy…"
 meMA.Ode6C1T.text = "O immaculate Virgin, the enemy is destroyed by your life-giving Offspring. Adam is brought to life, even though he was put to death by disobedience in ancient times when he consumed the fruit. Thus, O all-blameless Lady, he praises you and calls you blessed."
 
-meMA.Ode6C21.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode6C21.ode = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.ode
+meMA.Ode6C21.mode = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.mode
 meMA.Ode6C21.greekmelody = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.greekname
 meMA.Ode6C21.melody = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.notmetered
 meMA.Ode6C21.incipit = "O all-blessed George, you kept…"
@@ -309,8 +309,8 @@ meMA.Ode6C2T.melody = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.notmetered
 meMA.Ode6C2T.incipit = "O all-pure one, you have…"
 meMA.Ode6C2T.text = "O all-pure one, you have woven a purple robe for the King of all with an unfathomable weaving by the good pleasure of the Father and the Holy Spirit. He clothed Himself in your flesh without change or confusion."
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode6H.ode = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.ode
+meMA.Ode6H.mode = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.mode
 meMA.Ode6H.greekmelody = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.greekname
 meMA.Ode6H.melody = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.melody
 meMA.Ode6H.incipit = he.h.m4_en_US_unknown.heHE.ZaliMeLogismon.incipit
@@ -325,8 +325,8 @@ meMA.Oikos26.text = ""
 meMA.Oikos27.text = ""
 meMA.Oikos28.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode7C11.ode = he.h.m1_en_US_unknown.heHE.SeNoitin.ode
+meMA.Ode7C11.mode = he.h.m1_en_US_unknown.heHE.SeNoitin.mode
 meMA.Ode7C11.greekmelody = he.h.m1_en_US_unknown.heHE.SeNoitin.greekname
 meMA.Ode7C11.melody = he.h.m1_en_US_unknown.heHE.SeNoitin.notmetered
 meMA.Ode7C11.incipit = "Joseph and Aethalas shined like…"
@@ -350,8 +350,8 @@ meMA.Ode7C1T.melody = he.h.m1_en_US_unknown.heHE.SeNoitin.notmetered
 meMA.Ode7C1T.incipit = "O all-blameless Virgin, you have…"
 meMA.Ode7C1T.text = "O all-blameless Virgin, you have indeed become the divine adornment of hierarchs, the crown of the famous prizewinners, and the steady support of all who sing every day: “O praised and supremely glorious God of our Fathers. “"
 
-meMA.Ode7C21.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode7C21.ode = he.h.m4_en_US_unknown.heHE.ODiasosasEnPyri.ode
+meMA.Ode7C21.mode = he.h.m4_en_US_unknown.heHE.ODiasosasEnPyri.mode
 meMA.Ode7C21.greekmelody = he.h.m4_en_US_unknown.heHE.ODiasosasEnPyri.greekname
 meMA.Ode7C21.melody = he.h.m4_en_US_unknown.heHE.ODiasosasEnPyri.notmetered
 meMA.Ode7C21.incipit = "O blessed George, you considered…"
@@ -375,8 +375,8 @@ meMA.Ode7C2T.melody = he.h.m4_en_US_unknown.heHE.ODiasosasEnPyri.notmetered
 meMA.Ode7C2T.incipit = "O Virgin Mother of God…"
 meMA.Ode7C2T.text = "O Virgin Mother of God, break the conceit of the barbarians. Subject the counsels of the wicked to our faithful hierarchs. Magnify the horn of the Orthodox Church in glorious acts of bravery."
 
-meMA.Ode8C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode8C11.ode = he.h.m1_en_US_unknown.heHE.EnKaminoPaides.ode
+meMA.Ode8C11.mode = he.h.m1_en_US_unknown.heHE.EnKaminoPaides.mode
 meMA.Ode8C11.greekmelody = he.h.m1_en_US_unknown.heHE.EnKaminoPaides.greekname
 meMA.Ode8C11.melody = he.h.m1_en_US_unknown.heHE.EnKaminoPaides.notmetered
 meMA.Ode8C11.incipit = "O wise Martyrs, the enemies…"
@@ -406,8 +406,8 @@ meMA.Ode8C1T.melody = he.h.m1_en_US_unknown.heHE.EnKaminoPaides.notmetered
 meMA.Ode8C1T.incipit = "O Virgin, Jacob once beheld…"
 meMA.Ode8C1T.text = "O Virgin, Jacob once beheld you as a ladder by which God the Logos descended to earth and led us to the height. O Theotokos, we praise him without ceasing, and we supremely exalt Him unto all the ages."
 
-meMA.Ode8C21.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode8C21.ode = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.ode
+meMA.Ode8C21.mode = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.mode
 meMA.Ode8C21.greekmelody = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.greekname
 meMA.Ode8C21.melody = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.notmetered
 meMA.Ode8C21.incipit = "O Martyr, You warded off…"
@@ -431,15 +431,15 @@ meMA.Ode8C2T.melody = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.notmetered
 meMA.Ode8C2T.incipit = "O pure Virgin, your Child…"
 meMA.Ode8C2T.text = "O pure Virgin, your Child has ended the unceasing torrent of the corruption of death. He has given life to all men, who praise and supremely exalt Him as the God and Lord of all unto all the ages."
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode8H.ode = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.ode
+meMA.Ode8H.mode = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.mode
 meMA.Ode8H.greekmelody = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.greekname
 meMA.Ode8H.melody = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.melody
 meMA.Ode8H.incipit = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.incipit
 meMA.Ode8H.text = he.h.m4_en_US_unknown.heHE.GiKaiPantaTaEnAfti.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_unknown.misc.Mode1
+meMA.Ode9C11.ode = he.h.m1_en_US_unknown.heHE.TyponTisAgnis.ode
+meMA.Ode9C11.mode = he.h.m1_en_US_unknown.heHE.TyponTisAgnis.mode
 meMA.Ode9C11.greekmelody = he.h.m1_en_US_unknown.heHE.TyponTisAgnis.greekname
 meMA.Ode9C11.melody = he.h.m1_en_US_unknown.heHE.TyponTisAgnis.notmetered
 meMA.Ode9C11.incipit = "O blessed, glorious, and all-acclaimed…"
@@ -463,8 +463,8 @@ meMA.Ode9C1T.melody = he.h.m1_en_US_unknown.heHE.TyponTisAgnis.notmetered
 meMA.Ode9C1T.incipit = "O pure Virgin Mother, the…"
 meMA.Ode9C1T.text = "O pure Virgin Mother, the tongue completely fails to explain the dread mystery of your childbearing. For you gave a body to the Lord of Heaven and all creation, so that He could take on poverty in the flesh. Thus with one heart we glorify you."
 
-meMA.Ode9C21.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode9C21.ode = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.ode
+meMA.Ode9C21.mode = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.mode
 meMA.Ode9C21.greekmelody = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.greekname
 meMA.Ode9C21.melody = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.notmetered
 meMA.Ode9C21.incipit = "O prizewinner George, you have…"
@@ -488,8 +488,8 @@ meMA.Ode9C2T.melody = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.notmetered
 meMA.Ode9C2T.incipit = "O Son begotten before the…"
 meMA.Ode9C2T.text = "O Son begotten before the world in the same form as the unbegotten Father, You have now come in the last days to the Virgin by the Holy Spirit. You have deified humanity by taking up the poverty of the flesh."
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode9H.ode = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.ode
+meMA.Ode9H.mode = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.mode
 meMA.Ode9H.greekmelody = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.greekname
 meMA.Ode9H.melody = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.melody
 meMA.Ode9H.incipit = he.h.m4_en_US_unknown.heHE.OTokosSouAfthoros.incipit

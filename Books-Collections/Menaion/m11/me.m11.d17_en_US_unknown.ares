@@ -32,8 +32,8 @@ meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 
 //canon translated by Austin Martin, 2019
 
-meMA.Ode1C11.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode1C11.ode = he.h.m8_en_US_unknown.heHE.ArmatilatinFarao.ode
+meMA.Ode1C11.mode = he.h.m8_en_US_unknown.heHE.ArmatilatinFarao.mode
 meMA.Ode1C11.greekmelody = he.h.m8_en_US_unknown.heHE.ArmatilatinFarao.greekname
 meMA.Ode1C11.melody = he.h.m8_en_US_unknown.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C11.incipit = "O blessed Father Gregory, work…"
@@ -63,8 +63,8 @@ meMA.Ode1C1T.melody = he.h.m8_en_US_unknown.heHE.ArmatilatinFarao.notmetered
 meMA.Ode1C1T.incipit = "O pure Virgin, you sprang…"
 meMA.Ode1C1T.text = "O pure Virgin, you sprang from the royal root, and you unfathomably gave birth to Christ the King, the Logos of God. He took on flesh from your pure blood, and therefore he is twofold in nature and singular in personhood."
 
-meMA.Ode3C11.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3C11.ode = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.ode
+meMA.Ode3C11.mode = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.mode
 meMA.Ode3C11.greekmelody = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.greekname
 meMA.Ode3C11.melody = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.notmetered
 meMA.Ode3C11.incipit = "O Gregory, you purified your…"
@@ -94,14 +94,14 @@ meMA.Ode3C1T.melody = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.notmetered
 meMA.Ode3C1T.incipit = "O pure Maiden blessed by…"
 meMA.Ode3C1T.text = "O pure Maiden blessed by God, all of us know that you are the rod that budded with Christ the Flower of incorruption. You are the golden censer, for you hold in your arms the burning coal of the Divine Essence."
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.ode
+meMA.Ode3H.mode = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.incipit
 meMA.Ode3H.text = he.h.m8_en_US_unknown.heHE.OStereosasKatArchas.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_unknown.misc.Mode3
+meMA.Ode3Kathisma1.mode = he.a.m3_en_US_unknown.heAU.TheiasPisteos.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m3_en_US_unknown.heAU.TheiasPisteos.greekname
 meMA.Ode3Kathisma1.melody = he.a.m3_en_US_unknown.heAU.TheiasPisteos.notmetered
 meMA.Ode3Kathisma1.incipit = "O Gregory, you were a…"
@@ -112,8 +112,8 @@ meMA.Ode3KathismaT.melody = he.a.m3_en_US_unknown.heAU.TheiasPisteos.notmetered
 meMA.Ode3KathismaT.incipit = "O all-pure and only Virgin…"
 meMA.Ode3KathismaT.text = "O all-pure and only Virgin Mother, you are more pure than the Angels, for you were the sacred dwelling of the Logos. But I am more sinful than all, and I have been defiled by my sins of the flesh. O modest Maiden, wash me with the holy cleansing waters of your prayers and grant me great mercy." //oc.m3.d2_en_US_unknown.ocMA.Kathisma23.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode4C11.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode4C11.ode = he.h.m8_en_US_unknown.heHE.SyMouIschys.ode
+meMA.Ode4C11.mode = he.h.m8_en_US_unknown.heHE.SyMouIschys.mode
 meMA.Ode4C11.greekmelody = he.h.m8_en_US_unknown.heHE.SyMouIschys.greekname
 meMA.Ode4C11.melody = he.h.m8_en_US_unknown.heHE.SyMouIschys.notmetered
 meMA.Ode4C11.incipit = "O godly-minded Father Gregory, you…"
@@ -143,8 +143,8 @@ meMA.Ode4C1T.melody = he.h.m8_en_US_unknown.heHE.SyMouIschys.notmetered
 meMA.Ode4C1T.incipit = "O all-blameless Lady, you were…"
 meMA.Ode4C1T.text = "O all-blameless Lady, you were prefigured long ago by the ark that held the divinely inscribed Law. You unfathomably conceived the life-originating Logos in your womb. The Logos abundantly nourishes the souls of those who exclaim: “Glory to Your strength, O Friend of man.”"
 
-meMA.Ode5C11.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode5C11.ode = he.h.m8_en_US_unknown.heHE.InaTiMeAposo.ode
+meMA.Ode5C11.mode = he.h.m8_en_US_unknown.heHE.InaTiMeAposo.mode
 meMA.Ode5C11.greekmelody = he.h.m8_en_US_unknown.heHE.InaTiMeAposo.greekname
 meMA.Ode5C11.melody = he.h.m8_en_US_unknown.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C11.incipit = "O Hierarch of divine speech…"
@@ -174,8 +174,8 @@ meMA.Ode5C1T.melody = he.h.m8_en_US_unknown.heHE.InaTiMeAposo.notmetered
 meMA.Ode5C1T.incipit = "O Virgin, you were made…"
 meMA.Ode5C1T.text = "O Virgin, you were made beautiful with the immaculate fairness of your virginity. You covered over the distasteful shame of the first Eve when you gave birth to Christ, Who grants a mantle of immortality to those who venerate you."
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C11.incipit = "O godly-minded HIerarch, rescue me…"
@@ -199,8 +199,8 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.notmetered
 meMA.Ode6C1T.incipit = "O all-blameless Virgin, the efficacious…"
 meMA.Ode6C1T.text = "O all-blameless Virgin, the efficacious Spirit came upon you, and the Logos of God lived in you. Although He became incarnate, the Logos unfathomably remained unchanged."
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6H.mode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.incipit
@@ -208,8 +208,8 @@ meMA.Ode6H.text = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.text
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode7C11.ode = he.h.m8_en_US_unknown.heHE.TheouSynkatavasin.ode
+meMA.Ode7C11.mode = he.h.m8_en_US_unknown.heHE.TheouSynkatavasin.mode
 meMA.Ode7C11.greekmelody = he.h.m8_en_US_unknown.heHE.TheouSynkatavasin.greekname
 meMA.Ode7C11.melody = he.h.m8_en_US_unknown.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C11.incipit = "O Gregory, you were proven…"
@@ -233,8 +233,8 @@ meMA.Ode7C1T.melody = he.h.m8_en_US_unknown.heHE.TheouSynkatavasin.notmetered
 meMA.Ode7C1T.incipit = "O all-pure Virgin, now everything…"
 meMA.Ode7C1T.text = "O all-pure Virgin, now everything is full of divine light through you. You have manifested as the gate by which God had his discourse with the world, illuminating those who faithfully exclaim: “Blessed is the God of our Fathers.”"
 
-meMA.Ode8C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8C11.ode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.ode
+meMA.Ode8C11.mode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.mode
 meMA.Ode8C11.greekmelody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8C11.melody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C11.incipit = "O Gregory, you have made…"
@@ -258,15 +258,15 @@ meMA.Ode8C1T.melody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.notmetered
 meMA.Ode8C1T.incipit = "O most pure Maiden, you…"
 meMA.Ode8C1T.text = "O most pure Maiden, you shone with the beauty of virginity. You became the dwelling of the never-setting Light. You have illumined all who confess you as the true Theotokos with their whole soul, as they exclaim: “You Servants, bless Christ. O you priests, sing His praises. Exalt Him, O you people, unto all the ages.”"
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9C11.ode = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.ode
+meMA.Ode9C11.mode = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.mode
 meMA.Ode9C11.greekmelody = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.greekname
 meMA.Ode9C11.melody = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.notmetered
 meMA.Ode9C11.incipit = "O righteous Father and miracle-working…"
@@ -290,8 +290,8 @@ meMA.Ode9C1T.melody = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.notmetered
 meMA.Ode9C1T.incipit = "O Virgin, you became the…"
 meMA.Ode9C1T.text = "O Virgin, you became the Mother of God. Beyond nature you gave birth in a body to the good Logos that the Father in His goodness poured out from His heart before all time. And now we see that He is above all bodies, even though He has a body Himself."
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.ode
+meMA.Ode9H.mode = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_unknown.heHE.ExestiEpiTouto.incipit

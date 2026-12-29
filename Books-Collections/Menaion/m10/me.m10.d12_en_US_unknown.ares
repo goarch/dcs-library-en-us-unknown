@@ -23,7 +23,7 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.Stichera01.mode = miscellanea_en_US_unknown.misc.Mode1
+meVE.Stichera01.mode = he.a.m1_en_US_unknown.heAU.PaneffimoiMartyres.mode
 meVE.Stichera01.greekmelody = he.a.m1_en_US_unknown.heAU.PaneffimoiMartyres.greekname
 meVE.Stichera01.melody = he.a.m1_en_US_unknown.heAU.PaneffimoiMartyres.notmetered
 meVE.Stichera01.incipit = "The three holy Martyrs…"
@@ -57,21 +57,21 @@ meMA.C1.acrostic.text = ""
 meMA.C1.title = titles_en_US_unknown.ti.CanonMartyrs
 meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintsM.text
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_unknown.heHE.OuraniasApsidos.ode
+meMA.Ode3H.mode = he.h.m8_en_US_unknown.heHE.OuraniasApsidos.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_unknown.heHE.OuraniasApsidos.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_unknown.heHE.OuraniasApsidos.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_unknown.heHE.OuraniasApsidos.incipit
 meMA.Ode3H.text = he.h.m8_en_US_unknown.heHE.OuraniasApsidos.text
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.ode
+meMA.Ode6H.mode = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.incipit
 meMA.Ode6H.text = he.h.m8_en_US_unknown.heHE.IlasthitiMoiSotir.text
 
-meMA.Kontakion1.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Kontakion1.mode = he.a.m2_en_US_unknown.heAU.TaAnoZiton.mode
 meMA.Kontakion1.greekmelody = he.a.m2_en_US_unknown.heAU.TaAnoZiton.greekname
 meMA.Kontakion1.melody = he.a.m2_en_US_unknown.heAU.TaAnoZiton.notmetered
 meMA.Kontakion1.incipit = "The holy Martyrs and brave…"
@@ -79,21 +79,21 @@ meMA.Kontakion1.text = "The holy Martyrs and brave soldiers of Christ, Probos, T
 
 meMA.Oikos1.text = "The wise Martyrs Tarachos, Probos and Andronicos valiantly imitated the Passion of Jesus, when they were led into the stadium rejoicing; and they rebuked the godlessness of the lawless. Therefore with longing we honor their memory, and extol them with hymns of praise, and faithfully proclaim their feats; for the Lord has made them wondrous, like stars in the world, for they valiantly contested for the faith."
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_unknown.heHE.EptaplasiosKaminon.text
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.ode
+meMA.Ode9H.mode = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.incipit
 meMA.Ode9H.text = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.text
 
-meMA.Exaposteilarion1.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Exaposteilarion1.mode = he.a.m2_en_US_unknown.heAU.ToisMathitaisSynelthomen.mode
 meMA.Exaposteilarion1.greekmelody = he.a.m2_en_US_unknown.heAU.ToisMathitaisSynelthomen.greekname
 meMA.Exaposteilarion1.melody = he.a.m2_en_US_unknown.heAU.ToisMathitaisSynelthomen.notmetered
 meMA.Exaposteilarion1.incipit = "The Martyrs endured many kinds…"

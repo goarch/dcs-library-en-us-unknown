@@ -31,8 +31,8 @@ meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 
 //canon translated by Austin Martin, 2019
 
-meMA.Ode1C11.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_unknown.heHE.EnVythoKatestrose.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_unknown.heHE.EnVythoKatestrose.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_unknown.heHE.EnVythoKatestrose.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_unknown.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C11.incipit = "O Martyr Artemios, you fought…"
@@ -56,8 +56,8 @@ meMA.Ode1C1T.melody = he.h.m2_en_US_unknown.heHE.EnVythoKatestrose.notmetered
 meMA.Ode1C1T.incipit = "O all-pure Virgin, the bodiless…"
 meMA.Ode1C1T.text = "O all-pure Virgin, the bodiless Logos took on a body from you in a manner befitting of God because of His great love for mankind. He suffered His Passion and poured forth dispassion for humanity. He is the glorified Lord, for He is glorified in glory."
 
-meMA.Ode3C11.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.notmetered
 meMA.Ode3C11.incipit = "O glorious Artemios, desiring to…"
@@ -81,21 +81,21 @@ meMA.Ode3C1T.melody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.notmetered
 meMA.Ode3C1T.incipit = "O Lady, the Lord willed…"
 meMA.Ode3C1T.text = "O Lady, the Lord willed to take on flesh from your all-immaculate blood. He saves mankind and draws the assemblies of the Martyrs to Himself."
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode3H.ode = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.ode
+meMA.Ode3H.mode = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.mode
 meMA.Ode3H.greekmelody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.greekname
 meMA.Ode3H.melody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.melody
 meMA.Ode3H.incipit = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.incipit
 meMA.Ode3H.text = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.text
 
-meMA.Ode3Kathisma1.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3Kathisma1.mode = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.mode
 meMA.Ode3Kathisma1.greekmelody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.greekname
 meMA.Ode3Kathisma1.melody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.notmetered
 meMA.Ode3Kathisma1.incipit = "Let us all praise Christ’s…"
 meMA.Ode3Kathisma1.text = "Let us all praise Christ’s unconquerable soldier who radiates in mighty wonders. He is the brave and noble destroyer of our common enemy. Let us faithfully and fervently honor Artemios, for he heals those who ask him. He causes sorrowful trials to end, and he defends the downtrodden and troubled."
 
-meMA.Ode4C11.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_unknown.heHE.ElilythasEkParthenou.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_unknown.heHE.ElilythasEkParthenou.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_unknown.heHE.ElilythasEkParthenou.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_unknown.heHE.ElilythasEkParthenou.notmetered
 meMA.Ode4C11.incipit = "O Martyr, you were lifted…"
@@ -119,8 +119,8 @@ meMA.Ode4C1T.melody = he.h.m2_en_US_unknown.heHE.ElilythasEkParthenou.notmetered
 meMA.Ode4C1T.incipit = "O Lady, God preserved you…"
 meMA.Ode4C1T.text = "O Lady, God preserved you as a spotless and inviolate virgin after childbirth. In His complete goodness, He desired to take my entire human nature upon Himself in your womb."
 
-meMA.Ode5C11.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_unknown.heHE.MesitisTheou.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_unknown.heHE.MesitisTheou.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_unknown.heHE.MesitisTheou.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_unknown.heHE.MesitisTheou.notmetered
 meMA.Ode5C11.incipit = "O Artemios, you were the…"
@@ -144,8 +144,8 @@ meMA.Ode5C1T.melody = he.h.m2_en_US_unknown.heHE.MesitisTheou.notmetered
 meMA.Ode5C1T.incipit = "O Lady, the mighty One…"
 meMA.Ode5C1T.text = "O Lady, the mighty One, Who for our sakes was voluntarily born from you and endured the Cross and burial, made Artemios a most firm witness of His sufferings."
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "O Artemios, you offered yourself…"
@@ -169,8 +169,8 @@ meMA.Ode6C1T.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C1T.incipit = "O Virgin Theotokos, deliver your…"
 meMA.Ode6C1T.text = "O Virgin Theotokos, deliver your servants who are tossed about in a gale of afflictions and assaulted by stormy waters."
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode6H.ode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6H.mode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6H.greekmelody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6H.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.melody
 meMA.Ode6H.incipit = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.incipit
@@ -178,8 +178,8 @@ meMA.Ode6H.text = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.text
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C11.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_unknown.heHE.AntitheonProstagma.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_unknown.heHE.AntitheonProstagma.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_unknown.heHE.AntitheonProstagma.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_unknown.heHE.AntitheonProstagma.notmetered
 meMA.Ode7C11.incipit = "O Martyr Artemios, you destroyed…"
@@ -203,8 +203,8 @@ meMA.Ode7C1T.melody = he.h.m2_en_US_unknown.heHE.AntitheonProstagma.notmetered
 meMA.Ode7C1T.incipit = "O all-blameless Virgin, you conceived…"
 meMA.Ode7C1T.text = "O all-blameless Virgin, you conceived Him in a manner befitting God who made immortality to spring up for the dead. O pure one, ask Him to deaden the passions of our bodies and to preserve everlasting life for us."
 
-meMA.Ode8C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_unknown.heHE.KaminosPote.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_unknown.heHE.KaminosPote.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_unknown.heHE.KaminosPote.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_unknown.heHE.KaminosPote.notmetered
 meMA.Ode8C11.incipit = "O glorious Artemios, you endured…"
@@ -234,15 +234,15 @@ meMA.Ode8C1T.melody = he.h.m2_en_US_unknown.heHE.KaminosPote.notmetered
 meMA.Ode8C1T.incipit = "O all-pure and immaculate Virgin…"
 meMA.Ode8C1T.text = "O all-pure and immaculate Virgin, after we had fallen by the bitter eating from the tree and had slipped in our transgressions, you made us new again by conceiving the Maker and enhypostatic Logos, Whom all we His works praise as the Lord."
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode8H.ode = he.h.m2_en_US_unknown.heHE.KaminosPote.ode
+meMA.Ode8H.mode = he.h.m2_en_US_unknown.heHE.KaminosPote.mode
 meMA.Ode8H.greekmelody = he.h.m2_en_US_unknown.heHE.KaminosPote.greekname
 meMA.Ode8H.melody = he.h.m2_en_US_unknown.heHE.KaminosPote.melody
 meMA.Ode8H.incipit = he.h.m2_en_US_unknown.heHE.KaminosPote.incipit
 meMA.Ode8H.text = he.h.m2_en_US_unknown.heHE.KaminosPote.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.notmetered
 meMA.Ode9C11.incipit = "O Martyr Artemios, you scorned…"
@@ -272,8 +272,8 @@ meMA.Ode9C1T.melody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.notmetered
 meMA.Ode9C1T.incipit = "O Lord, shine upon me…"
 meMA.Ode9C1T.text = "O Lord, shine upon me with the light of Your countenance, for I am covered over with the darkness of laziness. O Logos, Your true and pure Mother, the brilliance of the Angels, and the glorious Artemios implore you."
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode9H.ode = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.ode
+meMA.Ode9H.mode = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.mode
 meMA.Ode9H.greekmelody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.greekname
 meMA.Ode9H.melody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.melody
 meMA.Ode9H.incipit = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.incipit

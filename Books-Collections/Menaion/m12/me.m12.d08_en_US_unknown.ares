@@ -34,8 +34,8 @@ meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintW.text
 meMA.C2.title = titles_en_US_unknown.ti.CanonDevoutM
 meMA.C2.verse = //prayers_en_US_unknown.pr.verse_DevoutMan.text
 
-meMA.Ode1C1H.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode1C1H.ode = he.h.m2_en_US_unknown.heHE.DefteLaoi.ode
+meMA.Ode1C1H.mode = he.h.m2_en_US_unknown.heHE.DefteLaoi.mode
 meMA.Ode1C1H.greekmelody = he.h.m2_en_US_unknown.heHE.DefteLaoi.greekname
 meMA.Ode1C1H.melody = he.h.m2_en_US_unknown.heHE.DefteLaoi.melody
 meMA.Ode1C1H.incipit = he.h.m2_en_US_unknown.heHE.DefteLaoi.incipit
@@ -43,8 +43,8 @@ meMA.Ode1C1H.text = he.h.m2_en_US_unknown.heHE.DefteLaoi.text
 
 //canon translated by Austin Martin, 2019
 
-meMA.Ode1C11.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode1C11.ode = he.h.m2_en_US_unknown.heHE.DefteLaoi.ode
+meMA.Ode1C11.mode = he.h.m2_en_US_unknown.heHE.DefteLaoi.mode
 meMA.Ode1C11.greekmelody = he.h.m2_en_US_unknown.heHE.DefteLaoi.greekname
 meMA.Ode1C11.melody = he.h.m2_en_US_unknown.heHE.DefteLaoi.notmetered
 meMA.Ode1C11.incipit = "Today it is revealed to…"
@@ -62,15 +62,15 @@ meMA.Ode1C2T.melody = he.h.m2_en_US_unknown.heHE.DefteLaoi.notmetered
 meMA.Ode1C2T.incipit = "O immaculate Virgin, today the…"
 meMA.Ode1C2T.text = "O immaculate Virgin, today the race of mortals is given knowledge of its renewal and the good news of its adoption, for you have been conceived beyond what we had hoped for."
 
-meMA.Ode3C1H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode3C1H.ode = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.ode
+meMA.Ode3C1H.mode = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.mode
 meMA.Ode3C1H.greekmelody = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.greekname
 meMA.Ode3C1H.melody = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.melody
 meMA.Ode3C1H.incipit = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.incipit
 meMA.Ode3C1H.text = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.text
 
-meMA.Ode3C11.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode3C11.ode = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.ode
+meMA.Ode3C11.mode = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.mode
 meMA.Ode3C11.greekmelody = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.greekname
 meMA.Ode3C11.melody = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.notmetered
 meMA.Ode3C11.incipit = "Let us loudly blow the…"
@@ -88,28 +88,28 @@ meMA.Ode3C2T.melody = he.h.m2_en_US_unknown.heHE.StereosonImasEnSoiKyrie.notmete
 meMA.Ode3C2T.incipit = "O all-blameless Virgin, the prior…"
 meMA.Ode3C2T.text = "O all-blameless Virgin, the prior barrenness of mortals is now undone by the brilliance of divine works. You come forth beyond all hope from a barren woman without fruit, O all-blameless Virgin."
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode3H.ode = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.ode
+meMA.Ode3H.mode = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.mode
 meMA.Ode3H.greekmelody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.greekname
 meMA.Ode3H.melody = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.melody
 meMA.Ode3H.incipit = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.incipit
 meMA.Ode3H.text = he.h.m2_en_US_unknown.heHE.ExinthisenIErimos.text
 
-meMA.Ode3Kathisma3.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3Kathisma3.mode = he.a.m4_en_US_unknown.heAU.TachyProkatalave.mode
 meMA.Ode3Kathisma3.greekmelody = he.a.m4_en_US_unknown.heAU.TachyProkatalave.greekname
 meMA.Ode3Kathisma3.melody = he.a.m4_en_US_unknown.heAU.TachyProkatalave.notmetered
 meMA.Ode3Kathisma3.incipit = "Today the gate which shall…"
 meMA.Ode3Kathisma3.text = "Today the gate which shall not be entered is truly conceived for the world. The bright city shines with her light, and the only one without stain is declared today to the righteous by an Angel. Thus they joyfully exclaimed to the Creator: “The source of incorruption do you grant unto us as fruit.”"
 
-meMA.Ode4C1H.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode4C1H.ode = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.ode
+meMA.Ode4C1H.mode = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.mode
 meMA.Ode4C1H.greekmelody = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.greekname
 meMA.Ode4C1H.melody = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.melody
 meMA.Ode4C1H.incipit = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.incipit
 meMA.Ode4C1H.text = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.text
 
-meMA.Ode4C11.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode4C11.ode = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.ode
+meMA.Ode4C11.mode = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.mode
 meMA.Ode4C11.greekmelody = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.greekname
 meMA.Ode4C11.melody = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.notmetered
 meMA.Ode4C11.incipit = "O Theotokos, on this day…"
@@ -127,15 +127,15 @@ meMA.Ode4C2T.melody = he.h.m2_en_US_unknown.heHE.EisakikoaKyrieTinAkoin.notmeter
 meMA.Ode4C2T.incipit = "O Maiden, on this day…"
 meMA.Ode4C2T.text = "O Maiden, on this day the nature of humanity begins its fruitfulness to God as it accepts your conception."
 
-meMA.Ode5C1H.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode5C1H.ode = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.ode
+meMA.Ode5C1H.mode = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.mode
 meMA.Ode5C1H.greekmelody = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.greekname
 meMA.Ode5C1H.melody = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.melody
 meMA.Ode5C1H.incipit = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.incipit
 meMA.Ode5C1H.text = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.text
 
-meMA.Ode5C11.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode5C11.ode = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.ode
+meMA.Ode5C11.mode = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.mode
 meMA.Ode5C11.greekmelody = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.greekname
 meMA.Ode5C11.melody = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.notmetered
 meMA.Ode5C11.incipit = "O pure Bride of God…"
@@ -153,15 +153,15 @@ meMA.Ode5C2T.melody = he.h.m2_en_US_unknown.heHE.OTouFotosChorigos.notmetered
 meMA.Ode5C2T.incipit = "O pure Virgin, today your…"
 meMA.Ode5C2T.text = "O pure Virgin, today your noetic gifts pour forth in prefestal rivers like a fountain for us. We draw from it in abundance as we longingly praise and glorify you."
 
-meMA.Ode6C1H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode6C1H.ode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C1H.mode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C1H.greekmelody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C1H.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.melody
 meMA.Ode6C1H.incipit = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.incipit
 meMA.Ode6C1H.text = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode6C11.ode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6C11.mode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6C11.greekmelody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6C11.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C11.incipit = "Today begins the preludes of…"
@@ -179,8 +179,8 @@ meMA.Ode6C2T.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.notmetered
 meMA.Ode6C2T.incipit = "O graced of God, today…"
 meMA.Ode6C2T.text = "O graced of God, today those born on earth weave together a song of your praise in anticipation of your festival. Your venerable conception is good news of joy to them."
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode6H.ode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.ode
+meMA.Ode6H.mode = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.mode
 meMA.Ode6H.greekmelody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.greekname
 meMA.Ode6H.melody = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.melody
 meMA.Ode6H.incipit = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.incipit
@@ -188,15 +188,15 @@ meMA.Ode6H.text = he.h.m2_en_US_unknown.heHE.EnAvyssoPtaismaton.text
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C1H.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode7C1H.ode = he.h.m2_en_US_unknown.heHE.EikonosChrysis.ode
+meMA.Ode7C1H.mode = he.h.m2_en_US_unknown.heHE.EikonosChrysis.mode
 meMA.Ode7C1H.greekmelody = he.h.m2_en_US_unknown.heHE.EikonosChrysis.greekname
 meMA.Ode7C1H.melody = he.h.m2_en_US_unknown.heHE.EikonosChrysis.melody
 meMA.Ode7C1H.incipit = he.h.m2_en_US_unknown.heHE.EikonosChrysis.incipit
 meMA.Ode7C1H.text = he.h.m2_en_US_unknown.heHE.EikonosChrysis.text
 
-meMA.Ode7C11.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode7C11.ode = he.h.m2_en_US_unknown.heHE.EikonosChrysis.ode
+meMA.Ode7C11.mode = he.h.m2_en_US_unknown.heHE.EikonosChrysis.mode
 meMA.Ode7C11.greekmelody = he.h.m2_en_US_unknown.heHE.EikonosChrysis.greekname
 meMA.Ode7C11.melody = he.h.m2_en_US_unknown.heHE.EikonosChrysis.notmetered
 meMA.Ode7C11.incipit = "Today the foretaste of God’s…"
@@ -214,15 +214,15 @@ meMA.Ode7C2T.melody = he.h.m2_en_US_unknown.heHE.EikonosChrysis.notmetered
 meMA.Ode7C2T.incipit = "O immaculate one, because of…"
 meMA.Ode7C2T.text = "O immaculate one, because of your unanticipated conception, the nature of mortals is now established upon the noetic rock of the knowledge of the Master and of the divine nature. Having already proclaimed this, it now sings: “Blessed are You, the God of our Fathers.”"
 
-meMA.Ode8C1H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode8C1H.ode = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C1H.mode = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C1H.greekmelody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C1H.melody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.melody
 meMA.Ode8C1H.incipit = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.incipit
 meMA.Ode8C1H.text = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.text
 
-meMA.Ode8C11.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode8C11.ode = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8C11.mode = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8C11.greekmelody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8C11.melody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.notmetered
 meMA.Ode8C11.incipit = "The fruit of barrenness will…"
@@ -240,22 +240,22 @@ meMA.Ode8C2T.melody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.notmetered
 meMA.Ode8C2T.incipit = "O Birthgiver of God, we…"
 meMA.Ode8C2T.text = "O Birthgiver of God, we who trust and incessantly glory in you faithfully and longingly reverence your sacred conception. We praise the Lord without ceasing and supremely exalt Him unto all the ages."
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode8H.ode = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.ode
+meMA.Ode8H.mode = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.mode
 meMA.Ode8H.greekmelody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.greekname
 meMA.Ode8H.melody = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.melody
 meMA.Ode8H.incipit = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.incipit
 meMA.Ode8H.text = he.h.m2_en_US_unknown.heHE.TonEnKaminoTouPyros.text
 
-meMA.Ode9C1H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C1H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode9C1H.ode = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.ode
+meMA.Ode9C1H.mode = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.mode
 meMA.Ode9C1H.greekmelody = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.greekname
 meMA.Ode9C1H.melody = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.melody
 meMA.Ode9C1H.incipit = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.incipit
 meMA.Ode9C1H.text = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.text
 
-meMA.Ode9C11.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C11.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode9C11.ode = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.ode
+meMA.Ode9C11.mode = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.mode
 meMA.Ode9C11.greekmelody = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.greekname
 meMA.Ode9C11.melody = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.notmetered
 meMA.Ode9C11.incipit = "O most august and pure…"
@@ -273,8 +273,8 @@ meMA.Ode9C2T.melody = he.h.m2_en_US_unknown.heHE.TonEkTheouTheonLogon.notmetered
 meMA.Ode9C2T.incipit = "The grace of Christ’s compassion…"
 meMA.Ode9C2T.text = "The grace of Christ’s compassion pours out over all humanity in abundance. It has given you as a mediatress and supplier of all His blessings to mankind. Thus we faithfully and longingly bless you."
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode2
+meMA.Ode9H.ode = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.ode
+meMA.Ode9H.mode = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.mode
 meMA.Ode9H.greekmelody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.greekname
 meMA.Ode9H.melody = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.melody
 meMA.Ode9H.incipit = he.h.m2_en_US_unknown.heHE.AnarchouGennitoros.incipit

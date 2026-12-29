@@ -23,13 +23,13 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meMA.Kathisma12.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Kathisma12.mode = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.mode
 meMA.Kathisma12.greekmelody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.greekname
 meMA.Kathisma12.melody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.melody
 meMA.Kathisma12.incipit = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.incipit
 meMA.Kathisma12.text = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.text
 
-meMA.Kathisma21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Kathisma21.mode = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.mode
 meMA.Kathisma21.greekmelody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.greekname
 meMA.Kathisma21.melody = he.a.m4_en_US_unknown.heAU.OYpsotheisEnToStavro.notmetered
 meMA.Kathisma21.incipit = "O pure and modest maiden…"
@@ -43,15 +43,15 @@ meMA.C1.poet = poets_en_US_unknown.po.IoannouMonachou
 meMA.C1.title = titles_en_US_unknown.ti.CanonSaintW
 meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintW.text
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.text
 
-meMA.Ode6C11.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C11.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6C11.ode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.ode
+meMA.Ode6C11.mode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.mode
 meMA.Ode6C11.greekmelody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.greekname
 meMA.Ode6C11.melody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.notmetered
 meMA.Ode6C11.incipit = "O glorious maiden, you possessed…"
@@ -75,22 +75,22 @@ meMA.Ode6C1T.melody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.notmetered
 meMA.Ode6C1T.incipit = "We pray you, O Lady…"
 meMA.Ode6C1T.text = "We pray you, O Lady, who by a word conceived the Word in the flesh: Rescue our souls from the snares of the enemy."
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.ode
+meMA.Ode6H.mode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.incipit
 meMA.Ode6H.text = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.text
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_unknown.heHE.TonVasileaTonOuranon.ode
+meMA.Ode8H.mode = he.h.m8_en_US_unknown.heHE.TonVasileaTonOuranon.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_unknown.heHE.TonVasileaTonOuranon.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_unknown.heHE.TonVasileaTonOuranon.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_unknown.heHE.TonVasileaTonOuranon.incipit
 meMA.Ode8H.text = he.h.m8_en_US_unknown.heHE.TonVasileaTonOuranon.text
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_unknown.heHE.SeTinApeirogamon.ode
+meMA.Ode9H.mode = he.h.m8_en_US_unknown.heHE.SeTinApeirogamon.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_unknown.heHE.SeTinApeirogamon.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_unknown.heHE.SeTinApeirogamon.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_unknown.heHE.SeTinApeirogamon.incipit

@@ -23,7 +23,7 @@ meHO.commemorations = ""
 meHO.note1 = ""
 meHO.note2 = ""
 
-meVE.SticTheotokion.mode = miscellanea_en_US_unknown.misc.Mode8
+meVE.SticTheotokion.mode = he.a.m8_en_US_unknown.heAU.TiYmasKalesomen.mode
 meVE.SticTheotokion.greekmelody = he.a.m8_en_US_unknown.heAU.TiYmasKalesomen.greekname
 meVE.SticTheotokion.melody = he.a.m8_en_US_unknown.heAU.TiYmasKalesomen.name
 meVE.SticTheotokion.text = //me.m06.d18_en_US_unknown.meVE.SticTheotokion.text
@@ -32,29 +32,29 @@ meMA.C1.poet = poets_en_US_unknown.po.Theofanous
 meMA.C1.title = titles_en_US_unknown.ti.CanonSaintM
 meMA.C1.verse = //prayers_en_US_unknown.pr.verse_DevoutMan.text
 
-meMA.Ode3H.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode3H.ode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.ode
+meMA.Ode3H.mode = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.mode
 meMA.Ode3H.greekmelody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.greekname
 meMA.Ode3H.melody = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.melody
 meMA.Ode3H.incipit = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.incipit
 meMA.Ode3H.text = he.h.m8_en_US_unknown.heHE.SyEiToStereoma.text
 
-meMA.Ode6H.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode6H.ode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.ode
+meMA.Ode6H.mode = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.mode
 meMA.Ode6H.greekmelody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.greekname
 meMA.Ode6H.melody = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.melody
 meMA.Ode6H.incipit = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.incipit
 meMA.Ode6H.text = he.h.m8_en_US_unknown.heHE.ChitonaMoiParaschou.text
 
-meMA.Ode8H.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode8H.ode = he.h.m8_en_US_unknown.heHE.TonAnarchonVasilea.ode
+meMA.Ode8H.mode = he.h.m8_en_US_unknown.heHE.TonAnarchonVasilea.mode
 meMA.Ode8H.greekmelody = he.h.m8_en_US_unknown.heHE.TonAnarchonVasilea.greekname
 meMA.Ode8H.melody = he.h.m8_en_US_unknown.heHE.TonAnarchonVasilea.melody
 meMA.Ode8H.incipit = he.h.m8_en_US_unknown.heHE.TonAnarchonVasilea.incipit
 meMA.Ode8H.text = he.h.m8_en_US_unknown.heHE.TonAnarchonVasilea.text
 
-meMA.Ode9H.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9H.mode = miscellanea_en_US_unknown.misc.Mode8
+meMA.Ode9H.ode = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.ode
+meMA.Ode9H.mode = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.mode
 meMA.Ode9H.greekmelody = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.greekname
 meMA.Ode9H.melody = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.melody
 meMA.Ode9H.incipit = he.h.m8_en_US_unknown.heHE.EfrixePasaAkoi.incipit

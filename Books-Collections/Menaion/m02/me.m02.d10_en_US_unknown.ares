@@ -31,8 +31,8 @@ meMA.C1.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 meMA.C2.title = titles_en_US_unknown.ti.Canon2SaintM
 meMA.C2.verse = //prayers_en_US_unknown.pr.verse_SaintM.text
 
-meMA.Ode1C21.ode = miscellanea_en_US_unknown.misc.Ode1
-meMA.Ode1C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode1C21.ode = he.h.m4_en_US_unknown.heHE.AnoixoToStomaMou.ode
+meMA.Ode1C21.mode = he.h.m4_en_US_unknown.heHE.AnoixoToStomaMou.mode
 meMA.Ode1C21.greekmelody = he.h.m4_en_US_unknown.heHE.AnoixoToStomaMou.greekname
 meMA.Ode1C21.melody = he.h.m4_en_US_unknown.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C21.incipit = "O Lord, I desire to…"
@@ -56,8 +56,8 @@ meMA.Ode1C2T.melody = he.h.m4_en_US_unknown.heHE.AnoixoToStomaMou.notmetered
 meMA.Ode1C2T.incipit = "Let us praise the undefiled…"
 meMA.Ode1C2T.text = "Let us praise the undefiled Theotokos Mary, who is like a holy mountain. She is an urn of pure gold which held the One Who by nature is the Manna from above Which forever nourishes the faithful with grace."
 
-meMA.Ode3C21.ode = miscellanea_en_US_unknown.misc.Ode3
-meMA.Ode3C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode3C21.ode = he.h.m4_en_US_unknown.heHE.TousSousYmnologous.ode
+meMA.Ode3C21.mode = he.h.m4_en_US_unknown.heHE.TousSousYmnologous.mode
 meMA.Ode3C21.greekmelody = he.h.m4_en_US_unknown.heHE.TousSousYmnologous.greekname
 meMA.Ode3C21.melody = he.h.m4_en_US_unknown.heHE.TousSousYmnologous.notmetered
 meMA.Ode3C21.incipit = "O God-bearer, protect and preserve…"
@@ -81,8 +81,8 @@ meMA.Ode3C2T.melody = he.h.m4_en_US_unknown.heHE.TousSousYmnologous.notmetered
 meMA.Ode3C2T.incipit = "O immaculate Virgin Mother, Him…"
 meMA.Ode3C2T.text = "O immaculate Virgin Mother, Him Whom even the entire world cannot contain, you have contained in your womb the Son of God. O refuge of Christians, you held God the Logos in your arms."
 
-meMA.Ode4C21.ode = miscellanea_en_US_unknown.misc.Ode4
-meMA.Ode4C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode4C21.ode = he.h.m4_en_US_unknown.heHE.OKathimenosEnDoxi.ode
+meMA.Ode4C21.mode = he.h.m4_en_US_unknown.heHE.OKathimenosEnDoxi.mode
 meMA.Ode4C21.greekmelody = he.h.m4_en_US_unknown.heHE.OKathimenosEnDoxi.greekname
 meMA.Ode4C21.melody = he.h.m4_en_US_unknown.heHE.OKathimenosEnDoxi.notmetered
 meMA.Ode4C21.incipit = "O Saint, the One Who…"
@@ -106,8 +106,8 @@ meMA.Ode4C2T.melody = he.h.m4_en_US_unknown.heHE.OKathimenosEnDoxi.notmetered
 meMA.Ode4C2T.incipit = "Let us sing hymns to…"
 meMA.Ode4C2T.text = "Let us sing hymns to the immaculate Theotokos Mary. She gave birth to the Sun of Righteousness, and thus she is the heavenly gate that leads those who glorify her into the Kingdom of God."
 
-meMA.Ode5C21.ode = miscellanea_en_US_unknown.misc.Ode5
-meMA.Ode5C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode5C21.ode = he.h.m4_en_US_unknown.heHE.ExestiTaSympanta.ode
+meMA.Ode5C21.mode = he.h.m4_en_US_unknown.heHE.ExestiTaSympanta.mode
 meMA.Ode5C21.greekmelody = he.h.m4_en_US_unknown.heHE.ExestiTaSympanta.greekname
 meMA.Ode5C21.melody = he.h.m4_en_US_unknown.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C21.incipit = "O Saint, all creation was…"
@@ -131,8 +131,8 @@ meMA.Ode5C2T.melody = he.h.m4_en_US_unknown.heHE.ExestiTaSympanta.notmetered
 meMA.Ode5C2T.incipit = "O blameless and pure Virgin…"
 meMA.Ode5C2T.text = "O blameless and pure Virgin, the enhypostatic Logos of God descended upon your womb like rain upon the fleece. He saved the entire mortal race, for through its fall into sin it had withered as in burning heat."
 
-meMA.Ode6C21.ode = miscellanea_en_US_unknown.misc.Ode6
-meMA.Ode6C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode6C21.ode = he.h.m4_en_US_unknown.heHE.TinTheianTaftin.ode
+meMA.Ode6C21.mode = he.h.m4_en_US_unknown.heHE.TinTheianTaftin.mode
 meMA.Ode6C21.greekmelody = he.h.m4_en_US_unknown.heHE.TinTheianTaftin.greekname
 meMA.Ode6C21.melody = he.h.m4_en_US_unknown.heHE.TinTheianTaftin.notmetered
 meMA.Ode6C21.incipit = "Let us kiss the honorable…"
@@ -158,8 +158,8 @@ meMA.Ode6C2T.text = "O pure Bride of God, the fire of the Godhead dwelt in you. 
 
 meMA.Oikos1.text = ""
 
-meMA.Ode7C21.ode = miscellanea_en_US_unknown.misc.Ode7
-meMA.Ode7C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode7C21.ode = he.h.m4_en_US_unknown.heHE.OukElatrefsan.ode
+meMA.Ode7C21.mode = he.h.m4_en_US_unknown.heHE.OukElatrefsan.mode
 meMA.Ode7C21.greekmelody = he.h.m4_en_US_unknown.heHE.OukElatrefsan.greekname
 meMA.Ode7C21.melody = he.h.m4_en_US_unknown.heHE.OukElatrefsan.notmetered
 meMA.Ode7C21.incipit = "We sing hymns to you…"
@@ -183,8 +183,8 @@ meMA.Ode7C2T.melody = he.h.m4_en_US_unknown.heHE.OukElatrefsan.notmetered
 meMA.Ode7C2T.incipit = "The great never-setting Sun has…"
 meMA.Ode7C2T.text = "The great never-setting Sun has risen upon all mortals from your womb. With the light of knowledge He has enlightened everyone who exclaims: “Blessed, O all-pure, is the Fruit of your womb.”"
 
-meMA.Ode8C21.ode = miscellanea_en_US_unknown.misc.Ode8
-meMA.Ode8C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode8C21.ode = he.h.m4_en_US_unknown.heHE.PaidasEvageis.ode
+meMA.Ode8C21.mode = he.h.m4_en_US_unknown.heHE.PaidasEvageis.mode
 meMA.Ode8C21.greekmelody = he.h.m4_en_US_unknown.heHE.PaidasEvageis.greekname
 meMA.Ode8C21.melody = he.h.m4_en_US_unknown.heHE.PaidasEvageis.notmetered
 meMA.Ode8C21.incipit = "O wise Charalampos, you have…"
@@ -208,8 +208,8 @@ meMA.Ode8C2T.melody = he.h.m4_en_US_unknown.heHE.PaidasEvageis.notmetered
 meMA.Ode8C2T.incipit = "O Lady Bride of God…"
 meMA.Ode8C2T.text = "O Lady Bride of God, your Bridegroom from on high dwelt in you, for he found you to be a rose among thorns, a fragrant flower in the valley, and a lily without any blemish. Through you He made the whole word fragrant, which supremely exalts you unto all the ages."
 
-meMA.Ode9C21.ode = miscellanea_en_US_unknown.misc.Ode9
-meMA.Ode9C21.mode = miscellanea_en_US_unknown.misc.Mode4
+meMA.Ode9C21.ode = he.h.m4_en_US_unknown.heHE.ApasGigenis.ode
+meMA.Ode9C21.mode = he.h.m4_en_US_unknown.heHE.ApasGigenis.mode
 meMA.Ode9C21.greekmelody = he.h.m4_en_US_unknown.heHE.ApasGigenis.greekname
 meMA.Ode9C21.melody = he.h.m4_en_US_unknown.heHE.ApasGigenis.notmetered
 meMA.Ode9C21.incipit = "Let us the faithful approach…"
